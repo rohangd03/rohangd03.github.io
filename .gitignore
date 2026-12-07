@@ -1,0 +1,12 @@
+# Local notes and operating-system files
+/prompts.txt
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and temporary files
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
